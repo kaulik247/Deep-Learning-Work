@@ -1,0 +1,12 @@
+{
+  "experiment": "Experiment 3 - House Price Prediction Using ANN",
+  "dataset": "California Housing",
+  "seed": 42,
+  "train_samples": 16512,
+  "test_samples": 4128,
+  "epochs_trained": 51,
+  "mae": 0.35663441263414636,
+  "mse": 0.2832870244982665,
+  "rmse": 0.532247146068691,
+  "r2_score": 0.7838178544239276
+}

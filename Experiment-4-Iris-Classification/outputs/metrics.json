@@ -1,0 +1,11 @@
+{
+  "experiment": "Experiment 4 - Multiclass Flower Classification Using ANN",
+  "dataset": "Iris",
+  "seed": 42,
+  "train_samples": 120,
+  "test_samples": 30,
+  "epochs": 80,
+  "batch_size": 8,
+  "test_loss": 0.27975577116012573,
+  "test_accuracy": 0.9333333373069763
+}

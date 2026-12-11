@@ -1,0 +1,11 @@
+Config,Study_Group,Hidden_Layers,Learning_Rate,Batch_Size,Epochs,Dropout,Train_Accuracy,Val_Accuracy,Test_Accuracy,Train_Loss,Val_Loss,Test_Loss,Acc_Gap_(Train-Val),Loss_Gap_(Val-Train),Observed_Behavior
+C1_Shallow_Underfit,Architecture,[4],0.0005,64,10,0.0,0.7225,0.7473,0.7018,0.5707,0.5449,0.5819,-0.0247,-0.0258,Underfitting
+C2_Balanced_Baseline,Architecture,"[32, 16]",0.001,32,50,0.0,0.9973,0.978,0.9649,0.0153,0.0743,0.0884,0.0192,0.059,Well-Generalized
+C3_Balanced_Dropout,Dropout,"[64, 32]",0.001,32,50,0.3,0.9973,0.978,0.9561,0.012,0.0683,0.1073,0.0192,0.0563,Well-Generalized
+C4_Deep_Overfit_NoDropout,Dropout,"[256, 128, 64, 32]",0.003,16,120,0.0,1.0,0.967,0.9561,0.0,0.3208,0.5252,0.033,0.3208,Overfitting
+C5_Deep_With_Dropout,Dropout,"[256, 128, 64, 32]",0.001,32,80,0.4,1.0,0.967,0.9561,0.0001,0.146,0.2437,0.033,0.1459,Overfitting
+C6_LR_Low_0.0001,Learning Rate,"[64, 32]",0.0001,32,50,0.2,0.9643,0.956,0.9386,0.1472,0.1697,0.1841,0.0082,0.0225,Well-Generalized
+C7_LR_High_0.05,Learning Rate,"[64, 32]",0.05,32,50,0.2,0.9973,0.967,0.9474,0.0055,0.4815,0.4805,0.0302,0.476,Overfitting
+C8_Batch_Small_16,Batch Size,"[64, 32]",0.001,16,50,0.3,1.0,0.978,0.9649,0.0042,0.0708,0.115,0.022,0.0665,Well-Generalized
+C9_Batch_Large_256,Batch Size,"[64, 32]",0.001,256,50,0.3,0.9835,0.978,0.9474,0.0669,0.0877,0.106,0.0055,0.0208,Well-Generalized
+C10_Epochs_Low_10,Epochs,"[64, 32]",0.001,32,10,0.3,0.9835,0.978,0.9474,0.0767,0.0964,0.1142,0.0055,0.0197,Well-Generalized

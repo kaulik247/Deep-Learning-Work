@@ -1,0 +1,15 @@
+{
+  "experiment": "Experiment 2 - Email/SMS Spam Classification Using ANN",
+  "dataset": "SMS Spam Collection (UCI)",
+  "seed": 42,
+  "total_samples": 5572,
+  "train_samples": 4457,
+  "test_samples": 1115,
+  "tfidf_features": 3000,
+  "epochs_trained": 6,
+  "test_loss": 0.05588124319911003,
+  "accuracy": 0.9865470852017937,
+  "precision": 0.9652777777777778,
+  "recall": 0.9328859060402684,
+  "f1_score": 0.9488054607508533
+}

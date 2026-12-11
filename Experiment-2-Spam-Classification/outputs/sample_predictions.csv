@@ -1,0 +1,6 @@
+Message,Predicted_Label,Spam_Probability
+Congratulations! You have won a FREE $1000 gift card. Claim now at http://bit.ly/win1000,Spam,0.9889
+"Hey, are we still meeting at the library after the deep learning lecture?",Ham,0.0002
+URGENT! Your mobile number has been selected for a cash prize of 5000. Reply WIN to 80085.,Spam,0.996
+Please send me the notes for today's lab assignment before 6 pm.,Ham,0.0521
+Exclusive offer: Get 80% discount on medicines today only! Click www.promo-meds.com,Spam,0.9215
