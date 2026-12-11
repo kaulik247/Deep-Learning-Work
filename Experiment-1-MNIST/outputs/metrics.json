@@ -1,0 +1,13 @@
+{
+  "experiment": "Experiment 1 - Handwritten Digit Recognition Using ANN",
+  "dataset": "MNIST",
+  "seed": 42,
+  "train_samples": 60000,
+  "test_samples": 10000,
+  "epochs": 10,
+  "batch_size": 128,
+  "final_train_accuracy": 0.9878518581390381,
+  "final_val_accuracy": 0.9835000038146973,
+  "test_loss": 0.07067729532718658,
+  "test_accuracy": 0.9789999723434448
+}

@@ -1,0 +1,16 @@
+Sample_Index,Actual_Digit,Predicted_Digit,Confidence,Correct
+0,7,7,1.0,True
+1,2,2,0.9999,True
+2,1,1,1.0,True
+3,0,0,1.0,True
+4,4,4,1.0,True
+5,1,1,1.0,True
+6,4,4,1.0,True
+7,9,9,0.9985,True
+8,5,5,0.9349,True
+9,9,9,0.9996,True
+10,0,0,1.0,True
+11,6,6,1.0,True
+12,9,9,1.0,True
+13,0,0,1.0,True
+14,1,1,1.0,True
