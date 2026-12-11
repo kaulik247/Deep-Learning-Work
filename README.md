@@ -1,2 +1,2 @@
 # Deep-Learning-Work
-Deep Learning - Prakash NB
+Deep Learning - Dr. Prakash NB
